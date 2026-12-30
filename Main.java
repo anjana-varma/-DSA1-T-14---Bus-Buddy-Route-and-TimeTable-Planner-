@@ -17,8 +17,8 @@ public class Main {
 
             System.out.println("1. View Bus Routes");
             System.out.println("2. View Bus Timetable");
-            System.out.println("3. Find Route (Module 2)");
-            System.out.println("4. Analyze Route Sorting (Module 1)");
+            System.out.println("3. Find Route (Module 2 - Recursion)");
+            System.out.println("4. Analyze Complexity (Module 1)");
             System.out.println("5. Find Travel Time Pair (Module 3)");
             System.out.println("6. Find Continuous Journey (Module 3)");
             System.out.println("7. Calculate Journey Time (Module 3)");
@@ -51,27 +51,27 @@ public class Main {
                     break;
 
                 case 3:
-                    Module2.findRoute();
+                    BusBuddy1.findRoute();
                     break;
 
                 case 4:
-                    Module1.analyzeSorting();
+                    BusBuddy1.analyzeSorting();
                     break;
 
                 case 5:
-                    Module3.twoPointer();
+                    BusBuddy2.twoPointer();
                     break;
 
                 case 6:
-                    Module3.slidingWindow();
+                    BusBuddy2.slidingWindow();
                     break;
 
                 case 7:
-                    Module3.prefixSum();
+                    BusBuddy2.prefixSum();
                     break;
 
                 case 8:
-                    Module4.searchBus();
+                    BusBuddy2.searchBus();
                     break;
 
                 case 9:
@@ -87,4 +87,3 @@ public class Main {
         sc.close();
     }
 }
-
