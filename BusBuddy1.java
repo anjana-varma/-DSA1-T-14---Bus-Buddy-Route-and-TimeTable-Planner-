@@ -1,10 +1,13 @@
+
 import java.util.*;
 
 public class BusBuddy1 {
 
+    // ==========================================
     // MODULE 1: SORTING
+    // ==========================================
 
-    static void analyzeSorting() {
+    public static void analyzeSorting() {
 
         int[] distances = {45, 20, 60, 15, 35, 10};
 
@@ -50,7 +53,9 @@ public class BusBuddy1 {
     }
 
 
+    // ==========================================
     // MODULE 2: RECURSIVE DFS
+    // ==========================================
 
     static String[] stops = {
         "Miyapur",
@@ -76,12 +81,12 @@ public class BusBuddy1 {
         visited[current] = true;
         path.add(current);
 
-        // Base case
+        // Base Case
         if (current == destination) {
             return true;
         }
 
-        // Recursive case
+        // Recursive Case
         for (int[] connection : connections) {
 
             int next = -1;
@@ -105,17 +110,20 @@ public class BusBuddy1 {
         return false;
     }
 
-    static void findRoute() {
+
+    // MODULE 2 MENU METHOD
+    public static void findRoute() {
 
         System.out.println("\n========== MODULE 2 ==========");
+        System.out.println("RECURSIVE BUS ROUTE FINDER");
 
-        System.out.println("Available Stops:");
+        System.out.println("\nAvailable Stops:");
 
         for (int i = 0; i < stops.length; i++) {
             System.out.println(i + ". " + stops[i]);
         }
 
-        System.out.print("Enter starting stop number: ");
+        System.out.print("\nEnter starting stop number: ");
         int start = Main.sc.nextInt();
 
         System.out.print("Enter destination stop number: ");
